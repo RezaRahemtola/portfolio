@@ -22,7 +22,7 @@ const Passions = ({ chessElo }: PassionsProps) => {
 			{
 				icon: Award,
 				title: "Hackathons",
-				value: 35800,
+				value: 40000,
 				prefix: "$",
 				suffix: "+",
 				unit: "cash prizes won",
